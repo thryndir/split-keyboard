@@ -1,0 +1,8 @@
+*.pdf
+docs/resources/
+*.o
+.nix-cache/
+.nix-env/
+.envrc
+.direnv
+*.log
